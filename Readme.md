@@ -15,7 +15,7 @@
     <td width="60%" valign="top">
       <h2>🚀 About Me</h2>
       <p>
-        As a seasoned MERN stack developer, I bring a unique blend of technical expertise and business acumen to drive innovation and growth. With a strong background in building scalable architectures and automation workflows, I excel in delivering high-impact solutions that drive real-world value.
+        I'm a software engineer focused on full-stack development, AI integrations and workflow automation. I enjoy building practical products that connect user interfaces, APIs and data.
         Through my experience in AI-powered applications, I have developed a keen interest in product development and workflow optimization, always seeking opportunities to apply cutting-edge technologies to drive business success. My expertise in React.js, Node.js, REST APIs, and AI integrations such as RAG and LLM APIs enables me to craft robust and scalable solutions that meet the needs of today's fast-paced business landscape.
       </p>
       <br/>
@@ -29,8 +29,8 @@
       <br/>
       <div align="left">
         <a href="https://github.com/Jatinjain1802"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-        <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-        <a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
+        
+        
       </div>
     </td>
     <td width="40%" valign="middle" align="center">
@@ -48,6 +48,15 @@
   <i>react, node, express, mongo, tailwind, docker, aws, kubernetes, graphql</i><br/>
   <img src="https://skillicons.dev/icons?i=react,node,express,mongo,tailwind,aws,kubernetes,graphql&theme=dark&perline=12" />
 </p>
+
+## Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [Amplifyer](https://github.com/Jatinjain1802/amplifyer) | AI-powered brand intelligence |
+| [SheetSage AI](https://github.com/Jatinjain1802/BOT) | PDF extraction and spreadsheet workflows |
+| [Divishh](https://github.com/Jatinjain1802/Divishh) | React e-commerce and order inquiries |
+| [Portfolio](https://github.com/Jatinjain1802/Portfolio) | Next.js portfolio website |
 
 <h2 align="center">📊 Analytics & Activity</h2>
 
